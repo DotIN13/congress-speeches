@@ -1,0 +1,124 @@
+Title: MORNING BUSINESS
+Date: 2026-02-02
+ID: CREC-2026-02-02-pt1-PgS438-2
+----------------------------------------
+
+<html>
+<head>
+<title>Congressional Record, Volume 172 Issue 23 (Monday, February 2, 2026)</title>
+</head>
+<body><pre>
+[Congressional Record Volume 172, Number 23 (Monday, February 2, 2026)]
+[Senate]
+[Pages S438-S439]
+From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]
+
+
+
+
+                            MORNING BUSINESS
+
+                                 ______
+                                 
+
+                       NOMINATION OF SEAN PLANKEY
+
+  Mr. WYDEN. Mr. President, I will object to the Senate proceeding to 
+the nomination of Sean Plankey of Pennsylvania, to be Director of the 
+Cybersecurity and Infrastructure Security Agency, CISA Department of 
+Homeland Security.
+  Since July 2022, I have been fighting to get CISA to release an 
+important,
+
+[[Page S439]]
+
+unclassified report titled ``U.S. Telecommunications Insecurity 2022'' 
+that the Agency commissioned from independent cyber security experts. 
+Congress and the American people have a right to read this report and 
+the shocking information it contains. The Senate has even passed a bill 
+demanding its release. Last session, I objected to proceeding to this 
+nomination until CISA finally released this report. Since CISA 
+continues to hide this report from the American people, I must continue 
+objecting to this nomination.
+  CISA permitted my staff to read the report in person at the Agency's 
+office in the fall of 2023. However, CISA has marked this unclassified 
+report ``For Official Use Only'' and has refused to provide copies of 
+the report to Congress and in response to FOIA requests from the 
+public. CISA claims that the report is predecisional and deliberative 
+and protected by a so-called ``deliberative process privilege.'' This 
+refusal is unjustified. Setting aside that a FOIA exemption does not 
+apply to disclosures to Congress, based on my staff's review of this 
+report, this report is a technical document containing factual 
+information about U.S. telecom security. Although the report includes 
+some general recommendations, the report does not recommend or discuss 
+specific policy options that CISA itself could take to address this 
+threat. And I want to emphasize that this report contains important 
+factual information that the public has a right to see. CISA must drop 
+its purported ``deliberative process privilege'' claim and stop hiding 
+this important information from the public.
+  I have repeatedly urged CISA to release this report, across two 
+administrations. I directly asked then-CISA Director Jen Easterly to 
+release the report in a February 27, 2024, phone call; however, she 
+continued to stonewall my requests until she left office in January 
+2025. On February 29, 2024, I wrote to then-President Biden, urging the 
+administration to take action to address the serious national security 
+threat posed by foreign governments exploiting U.S. phone carriers' 
+weak cyber security. In that letter to then-President Biden, I stated 
+that ``CISA is actively hiding information about [the threat] from the 
+American people . . . CISA refuses to publicly release this 
+unclassified report, which includes details that are relevant to 
+policymakers and Americans who care about the security of their 
+phones.'' The Biden administration took no action in response to my 
+letter.
+  The Trump administration has taken no action in response to my 
+requests either. On July 28, 2025, the Senate unanimously passed the 
+Telecom Cybersecurity Transparency Act, my bill that would require the 
+report's public release. Soon after, CISA told the press that it now 
+intended to release the report. However, it has still not done so. 
+Senator Warner and I sent a November 12, 2025, letter again urging DHS 
+to release the report. But in a December 18, 2025, phone call, Acting 
+Director Madhu Gottumukkala reiterated that CISA would continue to 
+withhold the report in its entirety from the public. In that call, Dr. 
+Gottumukkala made a new claim that releasing the report would threaten 
+our country's cyber security. Given that the report details 
+vulnerabilities that are already actively being exploited by our 
+adversaries and urgently need to be remediated, Dr. Gottumukkala's 
+claim is frankly absurd.
+  CISA's inaction on telecommunications security prompted the Agency's 
+top telecommunications security expert to file a whistleblower report 
+with the Federal Communications Commission FCC, in the summer of 2024. 
+Citing his access to nonpublic reports and other ``very concerning 
+information,'' the CISA official told the FCC that ``there have been 
+numerous incidents of successful, unauthorized attempts to access the 
+network user location data of communications service providers 
+operating in the USA.'' He added that foreign surveillance went beyond 
+location tracking and included ``the monitoring of voice and text 
+messages'' and ``the delivery of spyware to targeted devices.''
+  CISA's multiyear coverup of the phone companies' negligent cyber 
+security has real consequences. In a November 2024 joint statement, 
+CISA and the Federal Bureau of Investigation confirmed that the Chinese 
+Government hacked ``multiple telecommunications companies to enable the 
+theft of customer call records data, the compromise of private 
+communications of a limited number of individuals who are primarily 
+involved in government or political activity, and the copying of 
+certain information that was subject to U.S. law enforcement requests 
+pursuant to court orders.'' Vice President Vance subsequently revealed 
+that his communications and those of President Trump were compromised 
+in this hack. This espionage incident and the harm to U.S. national 
+security caused by it were the direct result of U.S. phone carriers' 
+failure to follow cyber security best practices, such as installing 
+security updates and using multifactor authentication and Federal 
+Agencies failing to hold these companies accountable.
+  The Federal Government still does not require U.S. phone companies to 
+meet minimum cybersecurity standards. While it is too late to prevent 
+the Salt Typhoon hack, there is still time to prevent the next 
+incident. As such, I intend to object to considering this nominee until 
+CISA agrees to release this report, which will enable Congress and the 
+public to better understand the current threats and the need for 
+stronger cyber defenses.
+
+                          ____________________
+
+
+</pre></body>
+</html>
